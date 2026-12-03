@@ -1,0 +1,504 @@
+rank,company,ticker,weight_pct
+1,Apple Inc.,AAPL,7.04
+2,Microsoft Corp,MSFT,6.52
+3,Nvidia Corp,NVDA,6.15
+4,Amazon.com Inc,AMZN,3.35
+5,"Meta Platforms, Inc. Class A",META,2.41
+6,Alphabet Inc. Class A,GOOGL,2.02
+7,Berkshire Hathaway Class B,BRK.B,1.8
+8,Alphabet Inc. Class C,GOOG,1.7
+9,Eli Lilly & Co.,LLY,1.59
+10,Broadcom Inc.,AVGO,1.45
+11,Jpmorgan Chase & Co.,JPM,1.36
+12,"Tesla, Inc.",TSLA,1.22
+13,Unitedhealth Group Incorporated,UNH,1.16
+14,Exxon Mobil Corporation,XOM,1.13
+15,Visa Inc.,V,0.92
+16,Procter & Gamble Company,PG,0.85
+17,Johnson & Johnson,JNJ,0.84
+18,Mastercard Incorporated,MA,0.84
+19,Costco Wholesale Corp,COST,0.83
+20,"Home Depot, Inc.",HD,0.77
+21,Abbvie Inc.,ABBV,0.73
+22,Walmart Inc.,WMT,0.69
+23,Netflix Inc,NFLX,0.63
+24,"Merck & Co., Inc.",MRK,0.63
+25,Coca-Cola Company,KO,0.59
+26,Bank of America Corporation,BAC,0.58
+27,Adobe Inc.,ADBE,0.54
+28,Chevron Corporation,CVX,0.54
+29,"Salesforce, Inc.",CRM,0.53
+30,"Pepsico, Inc.",PEP,0.5
+31,Advanced Micro Devices,AMD,0.5
+32,"Thermo Fisher Scientific, Inc.",TMO,0.5
+33,Linde Plc,LIN,0.48
+34,Oracle Corp,ORCL,0.47
+35,Accenture Plc,ACN,0.45
+36,Mcdonald's Corporation,MCD,0.44
+37,"Cisco Systems, Inc.",CSCO,0.43
+38,Wells Fargo & Co.,WFC,0.43
+39,Abbott Laboratories,ABT,0.42
+40,Texas Instruments Incorporated,TXN,0.41
+41,Philip Morris International Inc.,PM,0.4
+42,Ge Aerospace,GE,0.4
+43,Qualcomm Inc,QCOM,0.4
+44,International Business Machines Corporation,IBM,0.39
+45,Amgen Inc,AMGN,0.38
+46,Danaher Corporation,DHR,0.37
+47,Intuit Inc,INTU,0.37
+48,Verizon Communications,VZ,0.37
+49,Intuitive Surgical Inc.,ISRG,0.37
+50,Caterpillar Inc.,CAT,0.37
+51,"Servicenow, Inc.",NOW,0.36
+52,"Nextra Energy, Inc.",NEE,0.35
+53,The Walt Disney Company,DIS,0.35
+54,Goldman Sachs Group Inc.,GS,0.35
+55,S&p Global Inc.,SPGI,0.35
+56,Rtx Corporation,RTX,0.35
+57,Pfizer Inc.,PFE,0.34
+58,Applied Materials Inc,AMAT,0.34
+59,Comcast Corp,CMCSA,0.33
+60,Union Pacific Corp.,UNP,0.33
+61,"Uber Technologies, Inc.",UBER,0.32
+62,American Express Company,AXP,0.31
+63,Progressive Corporation,PGR,0.31
+64,At&t Inc.,T,0.3
+65,Lowe's Companies Inc.,LOW,0.3
+66,"Honeywell International, Inc.",HON,0.29
+67,Conocophillips,COP,0.28
+68,"Tjx Companies, Inc.",TJX,0.28
+69,Booking Holdings Inc.,BKNG,0.28
+70,Morgan Stanley,MS,0.27
+71,"Elevance Health, Inc.",ELV,0.27
+72,Vertex Pharmaceuticals Inc,VRTX,0.27
+73,"Blackrock, Inc.",BLK,0.27
+74,Regeneron Pharmaceuticals Inc,REGN,0.26
+75,Stryker Corporation,SYK,0.26
+76,Lockheed Martin Corp.,LMT,0.26
+77,"Eaton Corporation, Plcs",ETN,0.26
+78,Boston Scientific Corp.,BSX,0.25
+79,Citigroup Inc.,C,0.25
+80,Medtronic Plc,MDT,0.25
+81,"Prologis, Inc.",PLD,0.25
+82,"Palo Alto Networks, Inc.",PANW,0.25
+83,"Analog Devices, Inc.",ADI,0.24
+84,Chubb Limited,CB,0.24
+85,"Marsh & Mclennan Companies, Inc.",MMC,0.24
+86,Automatic Data Processing,ADP,0.24
+87,Starbucks Corp,SBUX,0.23
+88,Kla Corporation,KLAC,0.23
+89,"Micron Technology, Inc.",MU,0.22
+90,American Tower Corporation,AMT,0.22
+91,Lam Research Corp,LRCX,0.22
+92,"T-Mobile Us, Inc.",TMUS,0.22
+93,The Cigna Group,CI,0.22
+94,"Fiserv, Inc.",FI,0.22
+95,Bristol-Myers Squibb Co.,BMY,0.22
+96,"Nike, Inc.",NKE,0.21
+97,Blackstone Inc.,BX,0.21
+98,Gilead Sciences Inc,GILD,0.21
+99,Boeing Company,BA,0.21
+100,Deere & Company,DE,0.21
+101,The Charles Schwab Corporation,SCHW,0.21
+102,"Mondelez International, Inc. Class A",MDLZ,0.2
+103,The Southern Company,SO,0.2
+104,"United Parcel Service, Inc. Class B",UPS,0.2
+105,Intercontinental Exchange  Inc.,ICE,0.19
+106,"Altria Group, Inc.",MO,0.19
+107,Arista Networks,ANET,0.19
+108,Colgate-Palmolive Company,CL,0.19
+109,Duke Energy Corporation,DUK,0.19
+110,Intel Corp,INTC,0.18
+111,The Sherwin-Williams Company,SHW,0.18
+112,Zoetis Inc.,ZTS,0.18
+113,Kkr & Co. Inc.,KKR,0.17
+114,Trane Technologies Plc,TT,0.17
+115,Amphenol Corporation,APH,0.17
+116,Synopsys Inc,SNPS,0.17
+117,"Equinix, Inc. Reit",EQIX,0.17
+118,Cme Group Inc.,CME,0.16
+119,"Waste Management, Inc.",WM,0.16
+120,"Paypal Holdings, Inc.",PYPL,0.16
+121,"Chipotle Mexican Grill, Inc.",CMG,0.16
+122,"Hca Healthcare, Inc.",HCA,0.16
+123,Moody's Corporation,MCO,0.16
+124,Parker-Hannifin Corporation,PH,0.16
+125,Transdigm Group Incorporated,TDG,0.16
+126,"Eog Resources, Inc.",EOG,0.16
+127,Aon Plc Class A,AON,0.16
+128,3m Company,MMM,0.16
+129,Pnc Financial Services Group,PNC,0.16
+130,"Motorola Solutions, Inc.",MSI,0.15
+131,U.S. Bancorp,USB,0.15
+132,Northrop Grumman Corp.,NOC,0.15
+133,Cadence Design Systems,CDNS,0.15
+134,Mckesson Corporation,MCK,0.15
+135,Welltower Inc.,WELL,0.15
+136,Cvs Health Corporation,CVS,0.15
+137,Target Corporation,TGT,0.15
+138,"Becton, Dickinson and Co.",BDX,0.15
+139,Cintas Corp,CTAS,0.15
+140,Illinois Tool Works Inc.,ITW,0.14
+141,"O'reilly Automotive, Inc.",ORLY,0.14
+142,General Dynamics Corporation,GD,0.14
+143,Fedex Corporation,FDX,0.14
+144,Csx Corporation,CSX,0.14
+145,Nxp Semiconductors N.v.,NXPI,0.14
+146,"Ecolab, Inc.",ECL,0.13
+147,Schlumberger Limited,SLB,0.13
+148,Freeport-Mcmoran Inc.,FCX,0.13
+149,Arthur J. Gallagher & Co.,AJG,0.13
+150,"Crowdstrike Holdings, Inc. Class A",CRWD,0.13
+151,"Air Products & Chemicals, Inc.",APD,0.13
+152,Newmont Corporation,NEM,0.13
+153,Constellation Energy Corporation,CEG,0.13
+154,Marathon Petroleum Corporation,MPC,0.13
+155,Carrier Global Corporation,CARR,0.13
+156,Emerson Electric Co.,EMR,0.13
+157,"Roper Technologies, Inc.",ROP,0.13
+158,Truist Financial Corporation,TFC,0.12
+159,Phillips 66,PSX,0.12
+160,Norfolk Southern Corp.,NSC,0.12
+161,Aflac Inc.,AFL,0.12
+162,General Motors Company,GM,0.12
+163,D.R. Horton Inc.,DHI,0.12
+164,Marriot International Class A,MAR,0.12
+165,"Autozone, Inc.",AZO,0.12
+166,Williams Companies Inc.,WMB,0.12
+167,Capital One Financial,COF,0.12
+168,Autodesk Inc,ADSK,0.12
+169,Public Storage,PSA,0.12
+170,"Simon Property Group, Inc.",SPG,0.11
+171,Hilton Worldwide Holdings Inc.,HLT,0.11
+172,Realty Income Corporation,O,0.11
+173,"Oneok, Inc.",OKE,0.11
+174,"American Electric Power Company, Inc.",AEP,0.11
+175,Ge Vernova Inc.,GEV,0.11
+176,"The Travelers Companies, Inc.",TRV,0.11
+177,"Airbnb, Inc. Class A",ABNB,0.11
+178,Sempra,SRE,0.11
+179,Ross Stores Inc,ROST,0.11
+180,"American International Group, Inc.",AIG,0.11
+181,Bank of New York Mellon Corporation,BK,0.11
+182,Paccar Inc,PCAR,0.11
+183,The Allstate Corporation,ALL,0.1
+184,"United Rentals, Inc.",URI,0.1
+185,"Fortinet, Inc.",FTNT,0.1
+186,Crown Castle Inc.,CCI,0.1
+187,Kimberly-Clark Corp.,KMB,0.1
+188,"Digital Realty Trust, Inc.",DLR,0.1
+189,Johnson Controls International Plc,JCI,0.1
+190,"Dominion Energy, Inc.",D,0.1
+191,Te Connectivity Ltd,TEL,0.1
+192,Valero Energy Corporation,VLO,0.1
+193,"Msci, Inc.",MSCI,0.1
+194,Iqvia Holdings Inc.,IQV,0.1
+195,"Metlife, Inc.",MET,0.1
+196,Copart Inc,CPRT,0.1
+197,"Fidelity National Information Services, Inc.",FIS,0.1
+198,Lennar Corporation Class A,LEN,0.09
+199,"Monolithic Power Systems, Inc.",MPWR,0.09
+200,"Ameriprise Financial, Inc.",AMP,0.09
+201,"L3harris Technologies, Inc.",LHX,0.09
+202,Microchip Technology Inc,MCHP,0.09
+203,Ford Motor Company,F,0.09
+204,"Prudential Financial, Inc.",PRU,0.09
+205,"W.W. Grainger, Inc.",GWW,0.09
+206,Edwards Lifesciences Corp,EW,0.09
+207,Fair Isaac Corporation,FICO,0.09
+208,Humana Inc.,HUM,0.09
+209,Cummins Inc.,CMI,0.09
+210,Republic Services Inc.,RSG,0.09
+211,Arch Capital Group Ltd,ACGL,0.09
+212,Pg&e Corporation,PCG,0.09
+213,Centene Corporation,CNC,0.09
+214,Agilent Technologies Inc.,A,0.09
+215,Paychex Inc,PAYX,0.09
+216,Kenvue Inc.,KVUE,0.09
+217,"Kinder Morgan, Inc.",KMI,0.09
+218,"General Mills, Inc.",GIS,0.09
+219,Idexx Laboratories Inc,IDXX,0.09
+220,"Corteva, Inc.",CTVA,0.09
+221,Public Service Enterprise Group Incorporated,PEG,0.09
+222,"Cencora, Inc.",COR,0.08
+223,"Quanta Services, Inc.",PWR,0.08
+224,Royal Caribbean Group,RCL,0.08
+225,"Ametek, Inc.",AME,0.08
+226,"Verisk Analytics, Inc.",VRSK,0.08
+227,Sysco Corporation,SYY,0.08
+228,Fastenal Co,FAST,0.08
+229,Cognizant Technology Solutions,CTSH,0.08
+230,"Constellation Brands, Inc.",STZ,0.08
+231,Otis Worldwide Corporation,OTIS,0.08
+232,Hess Corporation,HES,0.08
+233,"Yum! Brands, Inc.",YUM,0.08
+234,Howmet Aerospace Inc.,HWM,0.08
+235,Exelon Corporation,EXC,0.08
+236,"Gartner, Inc.",IT,0.08
+237,Occidental Petroleum Corporation,OXY,0.08
+238,Dow Inc.,DOW,0.08
+239,Keurig Dr Pepper Inc.,KDP,0.08
+240,"Equifax, Incorporated",EFX,0.08
+241,"Extra Space Storage, Inc.",EXR,0.08
+242,Ingersoll Rand Inc.,IR,0.08
+243,Electronic Arts Inc,EA,0.08
+244,Nucor Corporation,NUE,0.08
+245,Resmed Inc.,RMD,0.08
+246,Ge Healthcare Technologies Inc.,GEHC,0.08
+247,Baker Hughes Company,BKR,0.08
+248,"Diamondback Energy, Inc.",FANG,0.07
+249,"Dupont De Nemours, Inc.",DD,0.07
+250,"Consolidated Edison, Inc.",ED,0.07
+251,"The Hartford Financial Services Group, Inc.",HIG,0.07
+252,Charter Comm Inc Del Cl a,CHTR,0.07
+253,Discover Financial Services,DFS,0.07
+254,Old Dominion Freight Line,ODFL,0.07
+255,The Kroger Co.,KR,0.07
+256,Vici Properties Inc.,VICI,0.07
+257,"Cbre Group, Inc.",CBRE,0.07
+258,"Xcel Energy, Inc.",XEL,0.07
+259,Monster Beverage Corporation,MNST,0.07
+260,Edison International,EIX,0.07
+261,On Semiconductor Corp,ON,0.07
+262,Iron Mountain Inc.,IRM,0.07
+263,Targa Resources Corp.,TRGP,0.07
+264,Xylem Inc,XYL,0.07
+265,Martin Marietta Materials,MLM,0.07
+266,Vulcan Materials Company,VMC,0.07
+267,Corning Incorporated,GLW,0.07
+268,Costar Group Inc,CSGP,0.07
+269,"Avalonbay Communities, Inc.",AVB,0.07
+270,Mettler-Toledo International,MTD,0.07
+271,Hp Inc.,HPQ,0.07
+272,"Rockwell Automation, Inc.",ROK,0.07
+273,"Ppg Industries, Inc.",PPG,0.06
+274,Willis Towers Watson Public Limited Companys,WTW,0.06
+275,Archer Daniels Midland Company,ADM,0.06
+276,Cdw Corporation,CDW,0.06
+277,Lululemon Athletica Inc.,LULU,0.06
+278,Biogen Inc.,BIIB,0.06
+279,Ebay Inc,EBAY,0.06
+280,Tractor Supply Co,TSCO,0.06
+281,"Nasdaq, Inc.",NDAQ,0.06
+282,"Wec Energy Group, Inc.",WEC,0.06
+283,Wabtec Inc.,WAB,0.06
+284,Devon Energy Corporation,DVN,0.06
+285,"Nvr, Inc.",NVR,0.06
+286,Fifth Third Bancorp,FITB,0.06
+287,"Global Payments, Inc.",GPN,0.06
+288,M&t Bank Corp.,MTB,0.06
+289,Halliburton Company,HAL,0.06
+290,Ansys Inc,ANSS,0.06
+291,The Kraft Heinz Company,KHC,0.06
+292,Garmin Ltd,GRMN,0.06
+293,"Dexcom, Inc.",DXCM,0.06
+294,Vistra Corp.,VST,0.06
+295,"Pultegroup, Inc.",PHM,0.06
+296,The Hershey Company,HSY,0.06
+297,"American Water Works Company, Inc",AWK,0.06
+298,"Cardinal Health, Inc.",CAH,0.06
+299,"Delta Air Lines, Inc.",DAL,0.06
+300,"Keysight Technologies, Inc.",KEYS,0.06
+301,International Flavors & Fragrances Inc.,IFF,0.06
+302,State Street Corporation,STT,0.06
+303,Fortive Corporation,FTV,0.06
+304,Dte Energy Company,DTE,0.05
+305,"Moderna, Inc.",MRNA,0.05
+306,"Axon Enterprise, Inc.",AXON,0.05
+307,Dover Corporation,DOV,0.05
+308,Take-Two Interactive Software Inc,TTWO,0.05
+309,Entergy Corporation,ETR,0.05
+310,Equity Residential,EQR,0.05
+311,Lyondellbasell Industries N.v. Class A,LYB,0.05
+312,Broadridge Financial Solutions Inc,BR,0.05
+313,"Brown & Brown, Inc.",BRO,0.05
+314,"Netapp, Inc",NTAP,0.05
+315,"Church & Dwight Co., Inc.",CHD,0.05
+316,"Ventas, Inc.",VTR,0.05
+317,"Tyler Technologies, Inc.",TYL,0.05
+318,Veralto Corporation,VLTO,0.05
+319,Sba Communications Corp,SBAC,0.05
+320,Deckers Outdoor Corp,DECK,0.05
+321,"Zimmer Biomet Holdings, Inc.",ZBH,0.05
+322,Hewlett Packard Enterprise Company,HPE,0.05
+323,"First Solar, Inc.",FSLR,0.05
+324,Smurfit Westrock Plc,SW,0.05
+325,Steris Plc,STE,0.05
+326,T Rowe Price Group Inc,TROW,0.05
+327,Ppl Corporation,PPL,0.05
+328,Eversource Energy,ES,0.05
+329,"West Pharmaceutical Services, Inc.",WST,0.05
+330,Godaddy Inc,GDDY,0.05
+331,"Super Micro Computer, Inc.",SMCI,0.05
+332,Firstenergy Corp.,FE,0.05
+333,"Raymond James Financial, Inc.",RJF,0.05
+334,Weyerhaeuser Company,WY,0.05
+335,"Corpay, Inc.",CPAY,0.05
+336,"Cboe Global Markets, Inc.",CBOE,0.05
+337,Regions Financial Corp.,RF,0.05
+338,"Leidos Holdings, Inc.",LDOS,0.05
+339,Ameren Corporation,AEE,0.05
+340,Cincinnati Financial Corp,CINF,0.05
+341,Kellanova,K,0.05
+342,"Builders Firstsource, Inc.",BLDR,0.05
+343,Huntington Bancshares Inc,HBAN,0.05
+344,Hubbell Incorporated,HUBB,0.05
+345,"Ptc, Inc",PTC,0.04
+346,The Estee Lauder Companies Inc. Class A,EL,0.04
+347,"The Cooper Companies, Inc.",COO,0.04
+348,Invitation Homes Inc.,INVH,0.04
+349,"Teradyne, Inc.",TER,0.04
+350,Waters Corp,WAT,0.04
+351,"Molina Healthcare, Inc.",MOH,0.04
+352,Synchrony Financial,SYF,0.04
+353,Western Digital Corp.,WDC,0.04
+354,Teledyne Technologies Incorporated,TDY,0.04
+355,Genuine Parts Company,GPC,0.04
+356,"Citizens Financial Group, Inc.",CFG,0.04
+357,"Mccormick & Company, Incorporated Non-Vtg Cs",MKC,0.04
+358,Eqt Corp,EQT,0.04
+359,Cms Energy Corporation,CMS,0.04
+360,Ball Corporation,BALL,0.04
+361,Clorox Company,CLX,0.04
+362,Omnicom Group Inc.,OMC,0.04
+363,Labcorp Holdings Inc.,LH,0.04
+364,"Best Buy Company, Inc.",BBY,0.04
+365,Aptiv Plc,APTV,0.04
+366,Atmos Energy Corporation,ATO,0.04
+367,Baxter International Inc.,BAX,0.04
+368,"Essex Property Trust, Inc",ESS,0.04
+369,Hologic Inc,HOLX,0.04
+370,Jacobs Solutions Inc.,J,0.04
+371,"Darden Restaurants, Inc.",DRI,0.04
+372,Seagate Technology Holdings Plcs,STX,0.04
+373,"Mid-America Apartment Communities, Inc.",MAA,0.04
+374,Northern Trust Corp,NTRS,0.04
+375,Packaging Corp of America,PKG,0.04
+376,"Tyson Foods, Inc.",TSN,0.04
+377,Dollar General Corp.,DG,0.04
+378,"Alexandria Real Estate Equities, Inc.",ARE,0.04
+379,Coterra Energy Inc.,CTRA,0.04
+380,W.R. Berkley Corporation,WRB,0.04
+381,"Ulta Beauty, Inc.",ULTA,0.04
+382,"Expedia Group, Inc.",EXPE,0.04
+383,"Principal Financial Group, Inc.",PFG,0.04
+384,"Textron, Inc.",TXT,0.04
+385,Avery Dennison Corp.,AVY,0.04
+386,Dollar Tree Inc.,DLTR,0.04
+387,Zebra Technologies Corporation,ZBRA,0.04
+388,Steel Dynamics Inc,STLD,0.04
+389,Quest Diagnostics Inc.,DGX,0.04
+390,Masco Corporation,MAS,0.04
+391,"Expeditors International of Washington, Inc.",EXPD,0.04
+392,"Nrg Energy, Inc.",NRG,0.04
+393,Skyworks Solutions Inc,SWKS,0.04
+394,"Warner Bros. Discovery, Inc. Series a",WBD,0.04
+395,"Centerpoint Energy, Inc.",CNP,0.04
+396,Southwest Airlines Co.,LUV,0.04
+397,"Everest Group, Ltd.",EG,0.04
+398,Align Technology Inc,ALGN,0.04
+399,International Paper Co.,IP,0.04
+400,Carnival Corporation,CCL,0.04
+401,"Enphase Energy, Inc.",ENPH,0.04
+402,Amcor Plcs,AMCR,0.03
+403,Marathon Oil Corporation,MRO,0.03
+404,Verisign Inc,VRSN,0.03
+405,Factset Research Systems,FDS,0.03
+406,Keycorp,KEY,0.03
+407,"Stanley Black & Decker, Inc.",SWK,0.03
+408,"Healthpeak Properties, Inc.",DOC,0.03
+409,Idex Corporation,IEX,0.03
+410,Kimco Realty Corp.,KIM,0.03
+411,Akamai Technologies Inc,AKAM,0.03
+412,"Cf Industries Holding, Inc.",CF,0.03
+413,"Revvity, Inc.",RVTY,0.03
+414,Loews Corporation,L,0.03
+415,Snap-on Incorporated,SNA,0.03
+416,Gen Digital Inc.,GEN,0.03
+417,"Conagra Brands, Inc.",CAG,0.03
+418,Nisource Inc.,NI,0.03
+419,Bunge Global Sa,BG,0.03
+420,Alliant Energy Corporation,LNT,0.03
+421,Domino's Pizza Inc.,DPZ,0.03
+422,"Universal Health Services, Inc. Class B",UHS,0.03
+423,Insulet Corporation,PODD,0.03
+424,Viatris Inc.,VTRS,0.03
+425,Pentair Plc,PNR,0.03
+426,Las Vegas Sands Corp.,LVS,0.03
+427,"Rollins, Inc.",ROL,0.03
+428,Jb Hunt Transport Services Inc,JBHT,0.03
+429,Trimble Inc.,TRMB,0.03
+430,"United Airlines Holdings, Inc.",UAL,0.03
+431,Nordson Corp,NDSN,0.03
+432,Live Nation Entertainment Inc.,LYV,0.03
+433,Pool Corporation,POOL,0.03
+434,"Evergy, Inc.",EVRG,0.03
+435,Carmax Inc.,KMX,0.03
+436,"Udr, Inc.",UDR,0.03
+437,Camden Property Trust,CPT,0.03
+438,Jabil Inc.,JBL,0.03
+439,Celanese Corporation,CE,0.03
+440,Henry (Jack) & Associates,JKHY,0.03
+441,"Host Hotels & Resorts, Inc.",HST,0.03
+442,Juniper Networks Inc,JNPR,0.03
+443,"The Interpublic Group of Companies, Inc.",IPG,0.03
+444,Allegion Public Limited Company,ALLE,0.03
+445,"C.H. Robinson Worldwide, Inc.",CHRW,0.03
+446,"F5, Inc.",FFIV,0.03
+447,Eastman Chemical Company,EMN,0.03
+448,Regency Centers Corporation,REG,0.03
+449,Bio-Techne Corp.,TECH,0.03
+450,The J.M. Smucker Company,SJM,0.02
+451,Aes Corporation,AES,0.02
+452,"Epam Systems, Inc.",EPAM,0.02
+453,Teleflex Incorporated,TFX,0.02
+454,"Huntington Ingalls Industries, Inc.",HII,0.02
+455,Lkq Corporation,LKQ,0.02
+456,"Qorvo, Inc.",QRVO,0.02
+457,"Catalent, Inc.",CTLT,0.02
+458,Albemarle Corporation,ALB,0.02
+459,News Corporation Class A,NWSA,0.02
+460,Apa Corporation,APA,0.02
+461,"Bxp, Inc.",BXP,0.02
+462,"Assurant, Inc.",AIZ,0.02
+463,"Charles River Laboratories International, Inc.",CRL,0.02
+464,"Match Group, Inc",MTCH,0.02
+465,A.O. Smith Corporation,AOS,0.02
+466,Fox Corporation Class A,FOXA,0.02
+467,Molson Coors Beverage Company Class B,TAP,0.02
+468,Pinnacle West Capital Corporation,PNW,0.02
+469,Campbell Soup Company,CPB,0.02
+470,Incyte Genomics Inc,INCY,0.02
+471,Generac Holdings Inc,GNRC,0.02
+472,Mgm Resorts International,MGM,0.02
+473,The Mosaic Company,MOS,0.02
+474,Hormel Foods Corporation,HRL,0.02
+475,"Tapestry, Inc.",TPR,0.02
+476,Henry Schein Inc,HSIC,0.02
+477,Marketaxess Holdings Inc.,MKTX,0.02
+478,Globe Life Inc.,GL,0.02
+479,"Dayforce, Inc.",DAY,0.02
+480,"Lamb Weston Holdings, Inc.",LW,0.02
+481,Solventum Corporation,SOLV,0.02
+482,"Hasbro, Inc.",HAS,0.02
+483,Federal Realty Investment Trust,FRT,0.02
+484,Davita Inc.,DVA,0.02
+485,Fmc Corporation,FMC,0.02
+486,Brown-Forman Corporation Class B,BF.B,0.02
+487,"Paycom Software, Inc.",PAYC,0.02
+488,Borgwarner Inc.,BWA,0.02
+489,"Caesars Entertainment, Inc.",CZR,0.02
+490,"Mohawk Industries, Inc.",MHK,0.02
+491,Invesco Ltd,IVZ,0.02
+492,Norwegian Cruise Line Holdings Ltd.s,NCLH,0.02
+493,Wynn Resorts Ltd,WYNN,0.02
+494,"Bath & Body Works, Inc.",BBWI,0.02
+495,"Bio-Rad Laboratories, Inc.Class A",BIO,0.01
+496,American Airlines Group Inc.,AAL,0.01
+497,Ralph Lauren Corporation,RL,0.01
+498,"Walgreens Boots Alliance, Inc",WBA,0.01
+499,"Etsy, Inc.",ETSY,0.01
+500,"Franklin Resources, Inc.",BEN,0.01
+501,Paramount Global Class B,PARA,0.01
+502,Fox Corporation Class B,FOX,0.01
+503,News Corporation Class B,NWS,0.01
