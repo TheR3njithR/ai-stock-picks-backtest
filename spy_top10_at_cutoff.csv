@@ -1,0 +1,13 @@
+# SPY top-10 weights as of 30 Aug 2024 close (Wayback snapshot 20240901194854 of https://www.slickcharts.com/sp500, page labelled 'holdings of the SPDR S&P 500 ETF Trust (SPY)').
+# Cross-check: Greenard Group / Scotia Wealth 8 Aug 2024 top-7: AAPL 6.87, MSFT 6.69, NVDA 5.77, AMZN 3.39, META 2.50, GOOGL 2.13, GOOG 1.79. Zacks 26 Aug 2024: AAPL 6.93%, top-10 about 34%.
+ticker,weight_pct,source
+AAPL,7.04,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+MSFT,6.52,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+NVDA,6.15,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+AMZN,3.35,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+META,2.41,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+GOOGL,2.02,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+BRK.B,1.8,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+GOOG,1.7,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+LLY,1.59,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
+AVGO,1.45,"Slickcharts SPY components, Wayback snapshot 2024-09-01 (prices of 30 Aug 2024)"
